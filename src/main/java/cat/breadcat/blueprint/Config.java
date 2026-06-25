@@ -45,6 +45,6 @@ public final class Config
 
     public JsonNode raw()
     {
-        return root;
+        return root.deepCopy();
     }
 }

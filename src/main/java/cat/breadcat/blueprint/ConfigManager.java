@@ -5,7 +5,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 
 import java.nio.file.Path;
 
-public final class ConfigLoader
+public final class ConfigManager
 {
     private static final ObjectMapper mapper = new ObjectMapper();
 
@@ -34,5 +34,10 @@ public final class ConfigLoader
         {
             throw new RuntimeException("Failed to save config: " + path, e);
         }
+    }
+
+    public static ConfigBuilder builder()
+    {
+        return new ConfigBuilder(mapper.createObjectNode());
     }
 }

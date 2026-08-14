@@ -1,4 +1,6 @@
 # Blueprint - Lightweight & Reliable config library for Java 
+![Status](https://img.shields.io/badge/status-deprecated-lightgrey)
+
 ### Part of my TANK Series
 
 ## Status
